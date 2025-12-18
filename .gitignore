@@ -1,0 +1,56 @@
+alexnet_cifar10_cls/models/alexnet_cifar10.pth
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# PyTorch
+*.pth
+*.pt
+*.ckpt
+
+# Data files
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# Logs
+logs/
+*.log
+
+# Docker
+*.tar
+docker-compose.override.yml
+
+# Kubeflow / ML artifacts
+mlruns/
+outputs/
+artifacts/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
